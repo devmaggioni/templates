@@ -1,0 +1,34 @@
+{
+  "type": "module",
+  "name": "api-express",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "types": "node",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "nodemon": "nodemon",
+    "migrate": "npx prisma migrate dev --name quick-migration"
+  },
+  "keywords": [],
+  "author": "Gabriel Maggioni",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.1.10",
+    "prisma": "^6.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.14.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "sqlite": "^5.1.1",
+    "zod": "^4.1.0"
+  }
+}

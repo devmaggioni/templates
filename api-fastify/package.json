@@ -1,0 +1,32 @@
+{
+  "type": "module",
+  "name": "api-fastify",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "types": "node",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "nodemon": "nodemon",
+    "migrate": "npx prisma migrate dev --name quick-migration"
+  },
+  "keywords": [],
+  "author": "Gabriel Maggioni",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.1.10",
+    "prisma": "^6.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.1.0",
+    "@fastify/helmet": "^13.0.1",
+    "@prisma/client": "^6.14.0",
+    "fastify": "^5.5.0",
+    "sqlite": "^5.1.1",
+    "zod": "^4.1.0"
+  }
+}
